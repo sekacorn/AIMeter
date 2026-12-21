@@ -8,7 +8,8 @@
   <strong>Español</strong> ·
   <a href="README.pt-BR.md">Português (Brasil)</a> ·
   <a href="README.fr.md">Français</a> ·
-  <a href="README.de.md">Deutsch</a>
+  <a href="README.de.md">Deutsch</a> ·
+  <a href="README.ar.md">العربية</a>
 </p>
 
 **Mide cuánto cuesta la IA, qué consigue y con qué eficiencia convierte el cómputo y el uso de modelos en resultados exitosos.**

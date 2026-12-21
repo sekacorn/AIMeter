@@ -8,7 +8,8 @@
   <a href="README.es.md">Español</a> ·
   <a href="README.pt-BR.md">Português (Brasil)</a> ·
   <a href="README.fr.md">Français</a> ·
-  <strong>Deutsch</strong>
+  <strong>Deutsch</strong> ·
+  <a href="README.ar.md">العربية</a>
 </p>
 
 **Misst, was KI kostet, was sie erreicht und wie effizient sie Rechenleistung und Modellnutzung in erfolgreiche Ergebnisse umsetzt.**

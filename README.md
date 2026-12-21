@@ -1,6 +1,6 @@
 # AIMeter
 
-**English** · [简体中文](https://github.com/sekacorn/AIMeter/blob/main/README.zh-CN.md) · [日本語](https://github.com/sekacorn/AIMeter/blob/main/README.ja.md) · [한국어](https://github.com/sekacorn/AIMeter/blob/main/README.ko.md) · [Español](https://github.com/sekacorn/AIMeter/blob/main/README.es.md) · [Português (Brasil)](https://github.com/sekacorn/AIMeter/blob/main/README.pt-BR.md) · [Français](https://github.com/sekacorn/AIMeter/blob/main/README.fr.md) · [Deutsch](https://github.com/sekacorn/AIMeter/blob/main/README.de.md)
+**English** · [简体中文](https://github.com/sekacorn/AIMeter/blob/main/README.zh-CN.md) · [日本語](https://github.com/sekacorn/AIMeter/blob/main/README.ja.md) · [한국어](https://github.com/sekacorn/AIMeter/blob/main/README.ko.md) · [Español](https://github.com/sekacorn/AIMeter/blob/main/README.es.md) · [Português (Brasil)](https://github.com/sekacorn/AIMeter/blob/main/README.pt-BR.md) · [Français](https://github.com/sekacorn/AIMeter/blob/main/README.fr.md) · [Deutsch](https://github.com/sekacorn/AIMeter/blob/main/README.de.md) · [العربية](https://github.com/sekacorn/AIMeter/blob/main/README.ar.md)
 
 AIMeter measures what AI costs, what it accomplishes, and how efficiently it converts compute and model usage into successful outcomes.
 
